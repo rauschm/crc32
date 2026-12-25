@@ -21,7 +21,7 @@ ifneq ($(and $(filter $(OS),Windows_NT),$(filter $(origin CC),default)),)
   CFLAGS  := /nologo /D_CRT_SECURE_NO_WARNINGS /O2 /MD /link setargv.obj /out:
   OBJ     := .obj
 else
-  CFLAGS  := -O2 -o 
+  CFLAGS  := -s -O2 -o 
   OBJ     := .o
 endif
 
